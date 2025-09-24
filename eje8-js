@@ -1,0 +1,14 @@
+// Función principal que recibe un callback
+function ejecutarDespues(callback) {
+  // setTimeout ejecuta la función después de 2000 ms (2 segundos)
+  setTimeout(function() {
+    callback(); // ejecutamos el callback
+  }, 2000);
+}
+
+// Ejemplo de uso
+function saludo() {
+  console.log("¡Hola! Esto se ejecutó después de 2 segundos.");
+}
+
+ejecutarDespues(saludo);
